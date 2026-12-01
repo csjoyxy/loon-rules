@@ -1,7 +1,7 @@
 # NAME: DustinWin proxy
 # SOURCE: https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/proxy.list
-# UPDATED: 2026-11-30 02:09 UTC
-# TOTAL: 26573
+# UPDATED: 2026-12-01 09:32 UTC
+# TOTAL: 26574
 DOMAIN-SUFFIX,1password.drift.click
 DOMAIN-SUFFIX,a4e8s8k3.map2.ssl.hwcdn.net
 DOMAIN-SUFFIX,adobeereg.com
@@ -1442,6 +1442,7 @@ DOMAIN-SUFFIX,alibabacloud.com.hk
 DOMAIN-SUFFIX,alibabacloud.com.my
 DOMAIN-SUFFIX,alibabacloud.com.sg
 DOMAIN-SUFFIX,alibabacloud.com.tw
+DOMAIN-SUFFIX,alibabacloudsso.com
 DOMAIN-SUFFIX,alicloud.com
 DOMAIN-SUFFIX,alienware.ae
 DOMAIN-SUFFIX,alienware.at

@@ -1,7 +1,7 @@
 # NAME: DustinWin cn
 # SOURCE: https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/cn.list
-# UPDATED: 2026-11-30 02:09 UTC
-# TOTAL: 109682
+# UPDATED: 2026-12-01 09:32 UTC
+# TOTAL: 109681
 DOMAIN-SUFFIX,api.blipsandchitz.me
 DOMAIN-SUFFIX,end-api.shallow.ink
 DOMAIN-SUFFIX,end.shallow.ink
@@ -1507,8 +1507,6 @@ DOMAIN-SUFFIX,123haiwai.com
 DOMAIN-SUFFIX,123hala.com
 DOMAIN-SUFFIX,123hao.com
 DOMAIN-SUFFIX,123huaiyun.com
-DOMAIN-SUFFIX,123juzi.com
-DOMAIN-SUFFIX,123juzi.net
 DOMAIN-SUFFIX,123kanfang.com
 DOMAIN-SUFFIX,123langlang.com
 DOMAIN-SUFFIX,123lm.com
@@ -19776,6 +19774,7 @@ DOMAIN-SUFFIX,chatnos.com
 DOMAIN-SUFFIX,chatopera.com
 DOMAIN-SUFFIX,chatppt.com
 DOMAIN-SUFFIX,chatqp.net
+DOMAIN-SUFFIX,chatterflycdn.com
 DOMAIN-SUFFIX,chatvgx.com
 DOMAIN-SUFFIX,chatyygpt.com
 DOMAIN-SUFFIX,chawo.com
