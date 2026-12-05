@@ -1,7 +1,7 @@
 # NAME: AI platforms (v2fly category-ai-!cn + ACL4SSR AI)
 # SOURCE: https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/category-ai-!cn , https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/AI.list
-# UPDATED: 2026-12-03 20:35 UTC
-# TOTAL: 238 (suffix 196 / domain 38 / keyword 4 / regexp skipped 1)
+# UPDATED: 2026-12-05 02:31 UTC
+# TOTAL: 242 (suffix 198 / domain 40 / keyword 4 / regexp skipped 1)
 DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,ai.azure.com
 DOMAIN-SUFFIX,ai.meta.com
@@ -164,6 +164,7 @@ DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,openai.org
 DOMAIN-SUFFIX,openaiapi-site.azureedge.net
+DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,openart.ai
 DOMAIN-SUFFIX,openclaw.ai
 DOMAIN-SUFFIX,opencode.ai
@@ -179,6 +180,7 @@ DOMAIN-SUFFIX,pplx.ai
 DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
 DOMAIN-SUFFIX,qoder.com
 DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
+DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,sider.ai
 DOMAIN-SUFFIX,sora.com
 DOMAIN-SUFFIX,spicywriter.com
@@ -222,6 +224,8 @@ DOMAIN,http-intake.logs.us5.datadoghq.com @telemetry
 DOMAIN,notebooklm-pa.googleapis.com
 DOMAIN,notebooklm.googleapis.com
 DOMAIN,o1158394.ingest.us.sentry.io @telemetry
+DOMAIN,o207216.ingest.sentry.io @ads @telemetry
+DOMAIN,o207216.ingest.us.sentry.io @ads @telemetry
 DOMAIN,o33249.ingest.sentry.io @ads @telemetry
 DOMAIN,o33249.ingest.us.sentry.io @ads @telemetry
 DOMAIN,openai.qualtrics.com @ads
