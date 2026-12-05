@@ -1,7 +1,7 @@
 # NAME: DustinWin proxy
 # SOURCE: https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/proxy.list
-# UPDATED: 2026-12-03 20:41 UTC
-# TOTAL: 25875
+# UPDATED: 2026-12-05 02:37 UTC
+# TOTAL: 25880
 DOMAIN-SUFFIX,1password.drift.click
 DOMAIN-SUFFIX,adobeereg.com
 DOMAIN-SUFFIX,agb9r0ad.qllfkl.com
@@ -17180,6 +17180,7 @@ DOMAIN-SUFFIX,opac-project.eu
 DOMAIN-SUFFIX,open.firstory.me
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openai.org
+DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,openamt.com
 DOMAIN-SUFFIX,openapiplatform.com
 DOMAIN-SUFFIX,openapiservice.com
@@ -18768,6 +18769,7 @@ DOMAIN-SUFFIX,qcmod.xyz
 DOMAIN-SUFFIX,qcomgeo2.com
 DOMAIN-SUFFIX,qctconnect.com
 DOMAIN-SUFFIX,qdiehzz7.me
+DOMAIN-SUFFIX,qgcmz.com
 DOMAIN-SUFFIX,qgirl.com.tw
 DOMAIN-SUFFIX,qi-gong.me
 DOMAIN-SUFFIX,qianbai.tw
@@ -19747,6 +19749,7 @@ DOMAIN-SUFFIX,seaporn.org
 DOMAIN-SUFFIX,search.aol.com
 DOMAIN-SUFFIX,search.com
 DOMAIN-SUFFIX,search.xxx
+DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,searchlightpictures.com
 DOMAIN-SUFFIX,searx.me
 DOMAIN-SUFFIX,seasidestory.tokyo
@@ -23775,6 +23778,7 @@ DOMAIN-SUFFIX,waa.tw
 DOMAIN-SUFFIX,waccas.com
 DOMAIN-SUFFIX,wadax.ne.jp
 DOMAIN-SUFFIX,waffle1999.com
+DOMAIN-SUFFIX,waifulabs.com
 DOMAIN-SUFFIX,waildberies.ru
 DOMAIN-SUFFIX,wainao.me
 DOMAIN-SUFFIX,waisongcha.com
@@ -24720,6 +24724,7 @@ DOMAIN-SUFFIX,xn--r8jwklh769hk43amcfoyl3z3a.com
 DOMAIN-SUFFIX,xn--ruq8a011kt6y.xn--hxt814e
 DOMAIN-SUFFIX,xn--sgt856gbjl.cc
 DOMAIN-SUFFIX,xn--sjqr38j.com
+DOMAIN-SUFFIX,xn--tiq30f9x7a5ym3tz.com
 DOMAIN-SUFFIX,xn--tkry91n.com
 DOMAIN-SUFFIX,xn--u2u927b.com
 DOMAIN-SUFFIX,xn--ubt498knmf.com
