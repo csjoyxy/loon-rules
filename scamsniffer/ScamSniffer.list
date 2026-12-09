@@ -1,6 +1,6 @@
 # NAME: ScamSniffer crypto phishing (latest 30000)
 # SOURCE: https://raw.githubusercontent.com/scamsniffer/scam-database/main/blacklist/domains.json
-# UPDATED: 2026-12-08 06:46 UTC
+# UPDATED: 2026-12-09 04:50 UTC
 # TOTAL: 30000
 DOMAIN-SUFFIX,gstockonbsc.com
 DOMAIN-SUFFIX,xoxo-page.xyz
