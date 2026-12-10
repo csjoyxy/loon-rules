@@ -1,7 +1,7 @@
 # NAME: DustinWin cn
 # SOURCE: https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/cn.list
-# UPDATED: 2026-12-09 04:59 UTC
-# TOTAL: 108827
+# UPDATED: 2026-12-10 08:59 UTC
+# TOTAL: 108825
 DOMAIN-SUFFIX,2mdn-cn.net
 DOMAIN-SUFFIX,2mdn.net
 DOMAIN-SUFFIX,a1.mzstatic.com
@@ -73866,8 +73866,6 @@ DOMAIN-SUFFIX,qweather.com
 DOMAIN-SUFFIX,qweather.net
 DOMAIN-SUFFIX,qweatherapi.com
 DOMAIN-SUFFIX,qwebapp.com
-DOMAIN-SUFFIX,qwen.ai
-DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,qwerdns.com
 DOMAIN-SUFFIX,qwerhost.com
 DOMAIN-SUFFIX,qwfync.com

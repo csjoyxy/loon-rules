@@ -1,7 +1,7 @@
 # NAME: DustinWin proxy
 # SOURCE: https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/proxy.list
-# UPDATED: 2026-12-09 04:59 UTC
-# TOTAL: 25884
+# UPDATED: 2026-12-10 08:59 UTC
+# TOTAL: 25886
 DOMAIN-SUFFIX,1password.drift.click
 DOMAIN-SUFFIX,adobeereg.com
 DOMAIN-SUFFIX,agb9r0ad.qllfkl.com
@@ -40,8 +40,8 @@ DOMAIN-SUFFIX,live-patreon-marketing.pantheonsite.io
 DOMAIN-SUFFIX,medone-education.thieme.com
 DOMAIN-SUFFIX,muse.jhu.edu
 DOMAIN-SUFFIX,nbbb1bb7.pmhcjk.com
-DOMAIN-SUFFIX,ntp-c.colorado.edu
 DOMAIN-SUFFIX,ntp.time.nl
+DOMAIN-SUFFIX,ntp.ufe.cz
 DOMAIN-SUFFIX,ntp0.ntp-servers.net
 DOMAIN-SUFFIX,ntp1.ntp-servers.net
 DOMAIN-SUFFIX,ntp1.time.nl
@@ -79,11 +79,13 @@ DOMAIN-SUFFIX,rsshub.rssforever.com
 DOMAIN-SUFFIX,rsshub.umzzz.com
 DOMAIN-SUFFIX,rsshub.woodland.cafe
 DOMAIN-SUFFIX,rsshub2.asailor.org
+DOMAIN-SUFFIX,stdtime.gov.hk
 DOMAIN-SUFFIX,straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
-DOMAIN-SUFFIX,ut1-time.colorado.edu
-DOMAIN-SUFFIX,utcnist.colorado.edu
-DOMAIN-SUFFIX,utcnist2.colorado.edu
-DOMAIN-SUFFIX,utcnist3.colorado.edu
+DOMAIN-SUFFIX,time.chu.nrc.ca
+DOMAIN-SUFFIX,time.hko.hk
+DOMAIN-SUFFIX,time.nrc.ca
+DOMAIN-SUFFIX,time.smg.gov.mo
+DOMAIN-SUFFIX,time.ufe.cz
 DOMAIN-SUFFIX,vsmarketplacebadge.apphb.com
 DOMAIN-SUFFIX,widgets.stripst.com
 DOMAIN-SUFFIX,wrds-www.wharton.upenn.edu
@@ -16735,7 +16737,6 @@ DOMAIN-SUFFIX,ntp.se
 DOMAIN-SUFFIX,ntp.t.ring.gr.jp
 DOMAIN-SUFFIX,ntp.tohoku.ac.jp
 DOMAIN-SUFFIX,ntp.tut.ac.jp
-DOMAIN-SUFFIX,ntp.ufe.cz
 DOMAIN-SUFFIX,ntp0.ring.gr.jp
 DOMAIN-SUFFIX,ntp1.jst.mfeed.ad.jp
 DOMAIN-SUFFIX,ntp1.plala.or.jp
@@ -18883,6 +18884,8 @@ DOMAIN-SUFFIX,qwant.com
 DOMAIN-SUFFIX,qwant.de
 DOMAIN-SUFFIX,qwant.fr
 DOMAIN-SUFFIX,qwant.it
+DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,qysg.cc
 DOMAIN-SUFFIX,qysg7.buzz
 DOMAIN-SUFFIX,qysg8.buzz
@@ -21925,7 +21928,6 @@ DOMAIN-SUFFIX,timdir.com
 DOMAIN-SUFFIX,time-messenger.ru
 DOMAIN-SUFFIX,time.com
 DOMAIN-SUFFIX,time.gov
-DOMAIN-SUFFIX,time.nrc.ca
 DOMAIN-SUFFIX,timefxapp.com
 DOMAIN-SUFFIX,timelinestoryteller.com
 DOMAIN-SUFFIX,timerbank.ru
