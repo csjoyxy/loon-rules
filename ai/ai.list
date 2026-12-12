@@ -1,7 +1,7 @@
 # NAME: AI platforms (v2fly category-ai-!cn + ACL4SSR AI)
 # SOURCE: https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/category-ai-!cn , https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/AI.list
-# UPDATED: 2026-12-11 10:25 UTC
-# TOTAL: 244 (suffix 200 / domain 40 / keyword 4 / regexp skipped 1)
+# UPDATED: 2026-12-12 10:37 UTC
+# TOTAL: 252 (suffix 202 / domain 46 / keyword 4 / regexp skipped 1)
 DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,ai.azure.com
 DOMAIN-SUFFIX,ai.meta.com
@@ -16,6 +16,7 @@ DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,anthropic.team
 DOMAIN-SUFFIX,antigravity-unleash.goog
 DOMAIN-SUFFIX,antigravity.google
+DOMAIN-SUFFIX,antigravity.google.com
 DOMAIN-SUFFIX,antspace.dev # https://github.com/aprilnea/reverse-engineering-claude-code-antspace
 DOMAIN-SUFFIX,anythingllm.com
 DOMAIN-SUFFIX,arena.ai
@@ -180,6 +181,7 @@ DOMAIN-SUFFIX,pplx.ai
 DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
 DOMAIN-SUFFIX,qoder.com
 DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwen.com
 DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
 DOMAIN-SUFFIX,searchgpt.com
@@ -203,10 +205,15 @@ DOMAIN-SUFFIX,youmind.ai
 DOMAIN-SUFFIX,youmind.com
 DOMAIN-SUFFIX,youmind.site
 DOMAIN,ai.google.dev
+DOMAIN,aicode.clients.google.com
+DOMAIN,aicode.clients6.google.com
+DOMAIN,alkalicore-pa.clients.google.com
 DOMAIN,alkalicore-pa.clients6.google.com
+DOMAIN,alkalimakersuite-pa.clients.google.com
 DOMAIN,alkalimakersuite-pa.clients6.google.com
 DOMAIN,antigravity-pa.googleapis.com
 DOMAIN,antigravity.googleapis.com
+DOMAIN,antigravity.static.usercontent.goog
 DOMAIN,api.together.xyz
 DOMAIN,appsgenaiserver-pa.clients.google.com
 DOMAIN,appsgenaiserver-pa.clients6.google.com
@@ -241,6 +248,7 @@ DOMAIN,production-copilot-host-westus.webpubsub.azure.com
 DOMAIN,production-openaicom-storage.azureedge.net
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN,sydney.bing.com
+DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
 DOMAIN-KEYWORD,anthropic
 DOMAIN-KEYWORD,antigravity
