@@ -1,7 +1,7 @@
 # NAME: DustinWin proxy
 # SOURCE: https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/proxy.list
-# UPDATED: 2026-12-11 10:34 UTC
-# TOTAL: 25886
+# UPDATED: 2026-12-12 10:43 UTC
+# TOTAL: 25888
 DOMAIN-SUFFIX,1password.drift.click
 DOMAIN-SUFFIX,adobeereg.com
 DOMAIN-SUFFIX,agb9r0ad.qllfkl.com
@@ -4761,6 +4761,7 @@ DOMAIN-SUFFIX,buycheapbeatsbydreshop.com
 DOMAIN-SUFFIX,buycheapbeatsdreuk.com
 DOMAIN-SUFFIX,buydrdrebeatbox.com
 DOMAIN-SUFFIX,buyfast-paysmart.net
+DOMAIN-SUFFIX,buygpt.pro
 DOMAIN-SUFFIX,buyingfacebooklikes.com
 DOMAIN-SUFFIX,buyitnow.com
 DOMAIN-SUFFIX,buyitnow.net
@@ -18885,6 +18886,7 @@ DOMAIN-SUFFIX,qwant.de
 DOMAIN-SUFFIX,qwant.fr
 DOMAIN-SUFFIX,qwant.it
 DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwen.com
 DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,qysg.cc
 DOMAIN-SUFFIX,qysg7.buzz

@@ -1,12 +1,17 @@
 # NAME: DustinWin ai
 # SOURCE: https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/ai.list
-# UPDATED: 2026-12-11 10:34 UTC
-# TOTAL: 219
+# UPDATED: 2026-12-12 10:43 UTC
+# TOTAL: 227
 DOMAIN-SUFFIX,ai.google.dev
+DOMAIN-SUFFIX,aicode.clients.google.com
+DOMAIN-SUFFIX,aicode.clients6.google.com
+DOMAIN-SUFFIX,alkalicore-pa.clients.google.com
 DOMAIN-SUFFIX,alkalicore-pa.clients6.google.com
+DOMAIN-SUFFIX,alkalimakersuite-pa.clients.google.com
 DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com
 DOMAIN-SUFFIX,antigravity-pa.googleapis.com
 DOMAIN-SUFFIX,antigravity.googleapis.com
+DOMAIN-SUFFIX,antigravity.static.usercontent.goog
 DOMAIN-SUFFIX,appsgenaiserver-pa.clients.google.com
 DOMAIN-SUFFIX,appsgenaiserver-pa.clients6.google.com
 DOMAIN-SUFFIX,appsgenaiserver-pa.googleapis.com
@@ -30,6 +35,7 @@ DOMAIN-SUFFIX,pplx-res.cloudinary.com
 DOMAIN-SUFFIX,production-copilot-host-westus.webpubsub.azure.com
 DOMAIN-SUFFIX,production-openaicom-storage.azureedge.net
 DOMAIN-SUFFIX,servd-anthropic-website.b-cdn.net
+DOMAIN-SUFFIX,webchannel-alkalimakersuite-pa.clients.google.com
 DOMAIN-SUFFIX,webchannel-alkalimakersuite-pa.clients6.google.com
 DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,ai.meta.com
@@ -44,6 +50,7 @@ DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,anthropic.team
 DOMAIN-SUFFIX,antigravity-unleash.goog
 DOMAIN-SUFFIX,antigravity.google
+DOMAIN-SUFFIX,antigravity.google.com
 DOMAIN-SUFFIX,antspace.dev
 DOMAIN-SUFFIX,anythingllm.com
 DOMAIN-SUFFIX,arena.ai
@@ -199,6 +206,7 @@ DOMAIN-SUFFIX,pplx.ai
 DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
 DOMAIN-SUFFIX,qoder.com
 DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwen.com
 DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
 DOMAIN-SUFFIX,searchgpt.com
