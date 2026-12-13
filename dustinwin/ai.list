@@ -1,6 +1,6 @@
 # NAME: DustinWin ai
 # SOURCE: https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/ai.list
-# UPDATED: 2026-12-12 10:43 UTC
+# UPDATED: 2026-12-13 08:52 UTC
 # TOTAL: 227
 DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,aicode.clients.google.com
