@@ -1,7 +1,7 @@
 # NAME: DustinWin networktest
 # SOURCE: https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/networktest.list
-# UPDATED: 2026-12-14 09:06 UTC
-# TOTAL: 1959
+# UPDATED: 2026-12-15 15:04 UTC
+# TOTAL: 1960
 DOMAIN-SUFFIX,2ip.kamensky-lab.ru
 DOMAIN-SUFFIX,2ip.telecom24.link
 DOMAIN-SUFFIX,am.i.mullvad.net
@@ -108,6 +108,7 @@ DOMAIN-SUFFIX,myip.sdu.dk
 DOMAIN-SUFFIX,myip.serverplus.tw
 DOMAIN-SUFFIX,myip.telespex.com
 DOMAIN-SUFFIX,myip.valkos.by
+DOMAIN-SUFFIX,stat.ripe.net
 DOMAIN-SUFFIX,twojeip.wp.pl
 DOMAIN-SUFFIX,v6ip.mail.ru
 DOMAIN-SUFFIX,whatismyip.akamai.com
