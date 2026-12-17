@@ -1,6 +1,6 @@
 # NAME: ScamSniffer crypto phishing (latest 30000)
 # SOURCE: https://raw.githubusercontent.com/scamsniffer/scam-database/main/blacklist/domains.json
-# UPDATED: 2026-12-16 09:12 UTC
+# UPDATED: 2026-12-17 01:26 UTC
 # TOTAL: 30000
 DOMAIN-SUFFIX,ggbok.xyz
 DOMAIN-SUFFIX,pons-allocation.cfd
