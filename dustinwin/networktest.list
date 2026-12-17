@@ -1,10 +1,11 @@
 # NAME: DustinWin networktest
 # SOURCE: https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/networktest.list
-# UPDATED: 2026-12-17 01:34 UTC
-# TOTAL: 1960
+# UPDATED: 2026-12-17 23:49 UTC
+# TOTAL: 1961
 DOMAIN-SUFFIX,2ip.kamensky-lab.ru
 DOMAIN-SUFFIX,2ip.telecom24.link
 DOMAIN-SUFFIX,am.i.mullvad.net
+DOMAIN-SUFFIX,api.beacondb.net
 DOMAIN-SUFFIX,check.torproject.org
 DOMAIN-SUFFIX,checkip.amazonaws.com
 DOMAIN-SUFFIX,checkip.dns.he.net
