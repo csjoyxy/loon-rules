@@ -1,7 +1,7 @@
 # NAME: AI platforms (v2fly category-ai-!cn + ACL4SSR AI)
 # SOURCE: https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/category-ai-!cn , https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/AI.list
-# UPDATED: 2026-12-19 23:12 UTC
-# TOTAL: 264 (suffix 214 / domain 46 / keyword 4 / regexp skipped 1)
+# UPDATED: 2026-12-20 23:42 UTC
+# TOTAL: 265 (suffix 215 / domain 46 / keyword 4 / regexp skipped 1)
 DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,ai.azure.com
 DOMAIN-SUFFIX,ai.meta.com
@@ -127,6 +127,7 @@ DOMAIN-SUFFIX,jules.google
 DOMAIN-SUFFIX,jules.google.com
 DOMAIN-SUFFIX,kimi.ai
 DOMAIN-SUFFIX,kiro.dev
+DOMAIN-SUFFIX,kling.ai
 DOMAIN-SUFFIX,labs.google
 DOMAIN-SUFFIX,labs.google.com
 DOMAIN-SUFFIX,labstailwind.pa.googleapis.com
